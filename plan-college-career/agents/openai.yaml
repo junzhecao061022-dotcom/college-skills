@@ -1,0 +1,4 @@
+interface:
+  display_name: "大学生生涯规划"
+  short_description: "为大学生制定可执行的学业、项目、实习与职业发展路线"
+  default_prompt: "使用 $plan-college-career 根据我的专业、年级和目标方向制定具体的大学生涯行动计划。"
